@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 53
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 337d74e421af42fea6004b422d3a3ee4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DevUtilities.RemoteDevUtilities.Editor::SAS.Utilities.RemoteDevUtilities.Editor.Configuration.RemoteDevUtilitiesProjectSettings
+  _runtimeConfigurationInitialized: 1
+  _runtime:
+    _enableRemoteAgent: 1
+    _buildDebugUiVisibility: 3
+    _allowCommandExecution: 1
+    _streamLogs: 1
+    _allowMiniTools: 1
+    _allowRuntimeSceneInspector: 1
+    _runtimeSceneInspector:
+      m_EnableInspector: 1
+      m_AutomaticallyCreateBootstrap: 1
+      m_PauseWhenOpen: 0
+      m_ConsumeInput: 1
+      m_HierarchyRefreshInterval: 1
+      m_IncludeInactiveObjects: 1
+      m_AutomaticRefresh: 1
+      m_AllowObjectPicking: 1
+      m_ObjectPickingLayerMask:
+        serializedVersion: 2
+        m_Bits: 4294967295
+      m_PickUiObjects: 1
+      m_PickTriggerColliders: 1
+      m_UseRendererBoundsFallback: 1
+      m_AllowValueChanges: 1
+      m_AllowActivationChanges: 1
+      m_AllowComponentEnableChanges: 1
+      m_BlockedNamespaces:
+      - UnityEditor
+      m_BlockedComponentTypes: []
+      m_AllowShaderInspection: 0
+      m_AllowShaderValueChanges: 0
+      m_AllowMaterialPropertyBlockChanges: 0
+      m_AllowMaterialInstantiation: 0
+      m_AllowSharedMaterialChanges: 0
+      m_AllowGlobalShaderChanges: 0
+      m_AllowTextureChanges: 0
+      m_ShowHiddenShaderProperties: 0
+      m_MaxInspectorMaterialInstances: 256
+      m_MaxVisibleShaderProperties: 256
+      m_NormalNumericStep: 1
+      m_LargeNumericStep: 10
+      m_SmallNumericStep: 0.1
+      m_NavigationRepeatDelay: 0.35
+      m_NavigationRepeatRate: 0.08
+      m_ControllerDeadZone: 0.55
+      m_UiScale: 1
+      m_BackgroundColor: {r: 0.055, g: 0.065, b: 0.085, a: 0.86}
+      m_FocusColor: {r: 0.22, g: 0.75, b: 1, a: 1}
+      m_HierarchyPanelWidth: 0.42
+      m_RegularFont: {fileID: 0}
+      m_BoldFont: {fileID: 0}
+    _enableExperimentalFrameRecorder: 0
+    _keepPlayerRunningInBackground: 1
+    _tcpPort: 3000
+    _enableTcpPortFallback: 1
+    _tcpPortFallbackCount: 9
+    _allowTcpConnectionsFromOtherMachines: 0
+    _enableLanDiscovery: 1
+    _enableLanDiscoveryDiagnosticLogs: 0
+    _tcpAccessToken: 
+    _maxQueuedLogs: 512
+    _maxLogsPerBatch: 64
+  _visibility:
+    _showNewToolsByDefault: 1
+    _visibleToolIds: []
+    _hiddenToolIds: []
+    _knownTools: []
+  _presentations:
+    _overrides: []
+  _commands:
+    _overrides: []

@@ -1,0 +1,947 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9106185067002372399
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Attack->To->LocoMotion
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -6736576259512663916}
+  m_TargetState: {fileID: 7383936760125653877}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Attack
+    m_Mode: 2
+    m_Type: 4
+    m_FloatValue: 0
+    m_CustomCondition: 
+--- !u!114 &-8144309643819232684
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-7709045701829386084
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: LocoMotion->To->Attack
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 7383936760125653877}
+  m_TargetState: {fileID: -6736576259512663916}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Attack
+    m_Mode: 1
+    m_Type: 4
+    m_FloatValue: 0
+    m_CustomCondition: 
+--- !u!114 &-7614610658286386800
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: Jump Descending
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1285, y: 601, z: 0}
+  m_Tag: 
+  m_StateActions:
+  - fullName: SAS.StateMachineCharacterController.DownwardMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 5
+  - fullName: SAS.StateMachineCharacterController.AerialMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.ApplyRotation, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: TurnSmoothTime
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.DecreaseCoyoteTimerCounter, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: CoyoteTime
+    whenToExecute: 4
+  - fullName: SAS.StateMachineGraph.Utilities.ApplyAnimatorParameter, AssemblyStateMachine,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: Fall
+    whenToExecute: 0
+  - fullName: SAS.StateMachineGraph.Utilities.ApplyAnimatorParameter, AssemblyStateMachine,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: Land
+    whenToExecute: 0
+  m_Transitions:
+  - {fileID: 165457489255027965}
+  - {fileID: -249183701446816079}
+  - {fileID: 1756612319027247188}
+--- !u!114 &-7069118549915809667
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e8e5e4f8dad46dcba4340a6fa36aca3, type: 3}
+  m_Name: Entry
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.EntryStateModel
+  m_Position: {x: 1560, y: 280, z: 0}
+  m_Transitions: []
+--- !u!114 &-6736576259512663916
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: Attack
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1836, y: 432, z: 0}
+  m_Tag: 
+  m_StateActions: []
+  m_Transitions:
+  - {fileID: -9106185067002372399}
+--- !u!114 &-5943765378086962137
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->New State
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-3265175146573912116
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-2817202295249388582
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e8e5e4f8dad46dcba4340a6fa36aca3, type: 3}
+  m_Name: Entry
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.EntryStateModel
+  m_Position: {x: 1018, y: 486, z: 0}
+  m_Transitions: []
+--- !u!114 &-1818984084363181093
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-1404876738358820697
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: Jump Ascending
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1286, y: 484, z: 0}
+  m_Tag: Jump
+  m_StateActions:
+  - fullName: SAS.StateMachineCharacterController.ConsumeRemainingJumpCount, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 1
+  - fullName: SAS.StateMachineCharacterController.UpwardMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 5
+  - fullName: SAS.StateMachineCharacterController.AerialMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.ApplyRotation, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: TurnSmoothTime
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.DecreaseCoyoteTimerCounter, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: CoyoteTime
+    whenToExecute: 4
+  m_Transitions:
+  - {fileID: 8976834898225899000}
+  - {fileID: 8138495459549282573}
+  - {fileID: 5633835851628189718}
+--- !u!114 &-1294538683894811666
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ed43b1bea1e69d49a73ea66f6732994, type: 3}
+  m_Name: Base StateMachine
+  m_EditorClassIdentifier: 
+  m_Position: {x: 300, y: 50, z: 0}
+  m_PositionAsUpNode: {x: 981, y: 606, z: 0}
+  m_AnyStatePosition: {x: 1295, y: 460, z: 0}
+  m_ParentStateMachine: {fileID: 0}
+  m_ChildStateMachines:
+  - {fileID: 822233229310876646}
+  m_StateModels:
+  - {fileID: 7383936760125653877}
+  - {fileID: -6736576259512663916}
+  - {fileID: 5723879210972037197}
+  m_EntryNode: {fileID: -7069118549915809667}
+  m_ExitNode: {fileID: 1285026805624382930}
+  m_Transitions: []
+--- !u!114 &-703697851263597076
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-278953230283621914
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &-249183701446816079
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Descending->To->Jump Ascending
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -7614610658286386800}
+  m_TargetState: {fileID: -1404876738358820697}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Jump
+    m_Mode: 1
+    m_Type: 9
+    m_FloatValue: 0
+    m_CustomCondition: 
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsWithinCoyoteTime, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsFirstJump, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1523b8ee4bacc64cb19ba28d47e9317, type: 3}
+  m_Name: Player State Machine Controller
+  m_EditorClassIdentifier: 
+  m_BaseStateMachineModel: {fileID: -1294538683894811666}
+  _parameters:
+  - m_Name: MoveInput
+    m_Type: 1
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+  - m_Name: JumpHold
+    m_Type: 4
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+  - m_Name: Jump
+    m_Type: 9
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+  - m_Name: Attack
+    m_Type: 4
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+  - m_Name: Interact
+    m_Type: 4
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+  m_DefaultStateModel: {fileID: 7383936760125653877}
+  m_AnyStateModel: {fileID: 7687902253306019718}
+--- !u!114 &165457489255027965
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Descending->To->LocoMotion
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -7614610658286386800}
+  m_TargetState: {fileID: 7383936760125653877}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsGrounded, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &401412766394657447
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &822233229310876646
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ed43b1bea1e69d49a73ea66f6732994, type: 3}
+  m_Name: InAir
+  m_EditorClassIdentifier: 
+  m_Position: {x: 2119, y: 282, z: 0}
+  m_PositionAsUpNode: {x: 700, y: 100, z: 0}
+  m_AnyStatePosition: {x: 623, y: 303, z: 0}
+  m_ParentStateMachine: {fileID: -1294538683894811666}
+  m_ChildStateMachines: []
+  m_StateModels:
+  - {fileID: -1404876738358820697}
+  - {fileID: -7614610658286386800}
+  m_EntryNode: {fileID: -2817202295249388582}
+  m_ExitNode: {fileID: 4192835401031776635}
+  m_Transitions: []
+--- !u!114 &1285026805624382930
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b300d3da8982460aa2a88cd5ea42a681, type: 3}
+  m_Name: Exit
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.ExitStateModel
+  m_Position: {x: 2058, y: -117, z: 0}
+  m_Transitions: []
+--- !u!114 &1423972287092226592
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &1583432891614265166
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: LocoMotion->To->Jump Ascending
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 7383936760125653877}
+  m_TargetNode: {fileID: -1404876738358820697}
+  m_SourceState: {fileID: 7383936760125653877}
+  m_TargetState: {fileID: -1404876738358820697}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Jump
+    m_Mode: 3
+    m_Type: 9
+    m_FloatValue: 0
+    m_CustomCondition: 
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsGrounded, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &1756612319027247188
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Descending->To->Jump Ascending
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -7614610658286386800}
+  m_TargetState: {fileID: -1404876738358820697}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Jump
+    m_Mode: 1
+    m_Type: 9
+    m_FloatValue: 0
+    m_CustomCondition: 
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsJumpAvailable, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - m_Name: Custom
+    m_Mode: 2
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.IsFirstJump, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &4114378345721202677
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: LocoMotion->To->Interact
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 7383936760125653877}
+  m_TargetState: {fileID: 5723879210972037197}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Interact
+    m_Mode: 1
+    m_Type: 4
+    m_FloatValue: 0
+    m_CustomCondition: 
+--- !u!114 &4192835401031776635
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b300d3da8982460aa2a88cd5ea42a681, type: 3}
+  m_Name: Exit
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.ExitStateModel
+  m_Position: {x: 1608, y: 493, z: 0}
+  m_Transitions: []
+--- !u!114 &5422640551416629469
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &5633835851628189718
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Ascending->To->Jump Descending
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -1404876738358820697}
+  m_TargetState: {fileID: -7614610658286386800}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Custom
+    m_Mode: 1
+    m_Type: 10
+    m_FloatValue: 0
+    m_CustomCondition: SAS.StateMachineCharacterController.HeadHitDetector, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+--- !u!114 &5723879210972037197
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: Interact
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1836, y: 179, z: 0}
+  m_Tag: 
+  m_StateActions:
+  - fullName: SAS.StateMachineCharacterController.VerticalPull, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: VerticalPull
+    whenToExecute: 4
+  - fullName: SAS.StateMachineGraph.Utilities.ApplyAnimatorParameter, AssemblyStateMachine,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: Idle
+    whenToExecute: 0
+  - fullName: SAS.StateMachineCharacterController.StopMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: 
+    whenToExecute: 1
+  m_Transitions:
+  - {fileID: 7090742331724709620}
+--- !u!114 &7090742331724709620
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Interact->To->LocoMotion
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 5723879210972037197}
+  m_TargetState: {fileID: 7383936760125653877}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: Interact
+    m_Mode: 2
+    m_Type: 4
+    m_FloatValue: 0
+    m_CustomCondition: 
+--- !u!114 &7383936760125653877
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: LocoMotion
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1836, y: 282, z: 0}
+  m_Tag: 
+  m_StateActions:
+  - fullName: SAS.StateMachineCharacterController.ResetDashing, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: NewTag (1)
+      sourceOptions: {fileID: 11400000, guid: b14a0eaccaf61554c877a1c0551b829b, type: 2}
+      lastKnownName: NewTag (1)
+    key: 
+    whenToExecute: 1
+  - fullName: SAS.StateMachineCharacterController.HorizontalMovement, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: MoveSpeed
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.VerticalPull, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: VerticalPull
+    whenToExecute: 4
+  - fullName: SAS.StateMachineCharacterController.ResetCoyoteTimerCounter, AssemblyStateMachineCharacterController,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: CoyoteTime
+    whenToExecute: 1
+  - fullName: SAS.StateMachineGraph.Utilities.ApplyActorParameter, AssemblyStateMachine,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    tag:
+      guid: 0
+      resolvedName: 
+      sourceOptions: {fileID: 0}
+      lastKnownName: 
+    key: Descending
+    whenToExecute: 0
+  m_Transitions:
+  - {fileID: -7709045701829386084}
+  - {fileID: 4114378345721202677}
+  - {fileID: 1583432891614265166}
+--- !u!114 &7636324222169201062
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &7687902253306019718
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7557f759ffd418e4bab479f7b35953ed, type: 3}
+  m_Name: Any State
+  m_EditorClassIdentifier: 
+  m_Position: {x: 1295, y: 460, z: 0}
+  m_Tag: 
+  m_StateActions: []
+  m_Transitions: []
+--- !u!114 &8138495459549282573
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Ascending->To->Jump Descending
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -1404876738358820697}
+  m_TargetState: {fileID: -7614610658286386800}
+  m_HasExitTime: 1
+  m_ExitTime: 0.3
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &8655277575948198157
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Entry->To->LocoMotion
+  m_EditorClassIdentifier: AssemblyStateMachine::SAS.StateMachineGraph.StateTransitionModel
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: 0}
+  m_TargetState: {fileID: 0}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions: []
+--- !u!114 &8976834898225899000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f0dc7669bda5a4eb7472cb2dc10cb7, type: 3}
+  m_Name: Jump Ascending->To->Jump Descending
+  m_EditorClassIdentifier: 
+  m_SourceNode: {fileID: 0}
+  m_TargetNode: {fileID: 0}
+  m_SourceState: {fileID: -1404876738358820697}
+  m_TargetState: {fileID: -7614610658286386800}
+  m_HasExitTime: 0
+  m_ExitTime: 0
+  m_WaitForAwaitableActionsToComplete: 1
+  m_Conditions:
+  - m_Name: JumpHold
+    m_Mode: 2
+    m_Type: 4
+    m_FloatValue: 0
+    m_CustomCondition: 
